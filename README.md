@@ -3,11 +3,18 @@
 
 🎓 Second-Year B.Sc Data Science Student
 
-## 👩‍💻 About Me
-- I'm a Data Science student passionate about technology and problem-solving.
-- Currently learning Python, SQL and Data Analytics.
-- Interested in Machine Learning and real-world projects.
-- Working towards becoming a Data Scientist.
+
+## 👋 About Me
+
+Hi! I'm **Thangalakshmi**, a second-year B.Sc. Data Science student passionate about data, technology, and problem-solving.
+
+- 🎓 Pursuing B.Sc. Data Science
+- 💻 Learning Python, SQL, and Data Structures
+- 📊 Exploring Data Analytics and Data Visualization
+- 🤖 Interested in Machine Learning and Artificial Intelligence
+- 🚀 Building practical projects and improving my technical skills
+- 🎯 Aspiring Data Scientist
+
 
 ## 💻 Technical Skills
 - Python
